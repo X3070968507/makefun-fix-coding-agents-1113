@@ -1,4 +1,4 @@
 #!/usr/bin/env python3
 """Print one sentence that fixes coding agents."""
 
-print("Always test your code before saying it's done, and make sure the fix actually works.")
+print("Reproduce the bug before you fix it, then rerun that exact command after — if you never saw it fail, you can't claim you made it pass.")

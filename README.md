@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b/X3070968507/makefun-fix-coding-agents-1113/rank.svg)](https://make.fun/bounty/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b)
 [![reward](https://make.fun/badge/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b/X3070968507/makefun-fix-coding-agents-1113/reward.svg)](https://make.fun/bounty/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b)
 
-> Always test your code before saying it's done, and make sure the fix actually works.
+> Reproduce the bug before you fix it, then rerun that exact command after — if you never saw it fail, you can't claim you made it pass.
 
 A single system-prompt line for AI coding agents, targeting the broken
 verification loop: agents declaring a fix complete without ever proving it.
